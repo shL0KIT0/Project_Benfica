@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1770369904 source:c:\users\cdlpc_alunos\documents\tiagodomingues-2tis\projetoprático1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

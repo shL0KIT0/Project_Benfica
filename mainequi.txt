@@ -1,0 +1,27 @@
+26
+1:Anatoliy Trubin:1:Agosto:2001:198:86.00:Guarda-redes:D
+24:Samuel Soares:15:Junho:2002:190:80.00:Guarda-redes:D
+50:Diogo Ferreira:10:Fevereiro:2007:193:83.00:Guarda-redes:D
+4:Antonio Silva:30:Outubro:2003:187:79.00:Defesa Central:D
+30:Nicolas Otamendi:12:Fevereiro:1988:183:81.00:Defesa Central:D
+64:Goncalo Oliveira:4:Julho:2006:180:75.00:Defesa Central:D
+26:Samuel Dahl:4:Março:2003:174:74.00:Defesa Esquerdo:E
+17:Amar Dedic:18:Agosto:2002:180:76.00:Lateral-Direito:D
+6:Alexander Bah:9:Dezembro:1997:183:76.00:Lateral-Direito:D
+71:Leandro Santos:28:Setembro:2005:181:72.00:Lateral-Direito:D
+5:Enzo Barrenechea:22:Maio:2001:186:81.00:Medio:D
+8:Fredrik Aursnes:10:Dezembro:1995:180:71.00:Medio:D
+20:Richard Rios:2:Junho:2000:187:74.00:Medio:D
+18:Leandro Barreiro:3:Julho:2000:174:65.00:Medio:D
+16:Manu Silva:12:Julho:2001:190:85.00:Medio:D
+68:Joao Veloso:27:Março:2005:186:78.00:Medio:D
+86:Diogo Prioste:26:Março:2004:179:74.00:Medio:D
+83:Rafael Luis:8:Novembro:2004:188:80.00:Medio:D
+84:Joao Rego:7:Junho:2005:182:75.00:Medio:D
+21:Andreas Schjelderup:1:Junho:2004:176:69.00:Extremo:D
+25:Gianluca Prestianni:31:Janeiro:2006:166:63.00:Avancado:D
+27:Bruma:24:Outubro:1994:173:70.00:Extremo:D
+14:Vangelis Pavlidis:21:Novembro:1998:186:77.00:Avancado:D
+39:Henrique Araujo:19:Janeiro:2002:182:74.00:Avancado:D
+9:Franjo Ivanovic:1:Outubro:2003:185:71.00:Avancado:D
+11:Dodi Lukebakio:24:Setembro:1997:187:77.00:Extremo:E
